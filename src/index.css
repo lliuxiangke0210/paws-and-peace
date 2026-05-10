@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito+Sans:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans SC", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Nunito Sans", "Noto Sans SC", sans-serif;
+
+  --color-primary: #546500;
+  --color-primary-container: #8da903;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #2f3900;
+  --color-surface: #fff8f0;
+  --color-on-surface: #1d1b16;
+  --color-surface-container: #f3ede4;
+  --color-surface-container-low: #f9f3ea;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline-variant: #c6c9b0;
+  --color-on-surface-variant: #454936;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans;
+  }
+}
+
+.shadow-ambient {
+  box-shadow: 0 8px 32px 0 rgba(141, 169, 3, 0.08);
+}
+
+.shadow-ambient-sm {
+  box-shadow: 0 4px 16px 0 rgba(141, 169, 3, 0.05);
+}
+
+.glass-panel {
+  background: rgba(253, 251, 247, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
